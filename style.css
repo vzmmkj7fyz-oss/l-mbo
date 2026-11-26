@@ -1,0 +1,203 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overscroll-behavior: none;
+    overflow-x: clip;
+    font-family: "Science Gothic", sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+
+}
+
+.mainpage{
+width:100vw;
+height: 100vh;
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+background-image: url(picturesforlimbo/Limbo\ main\ background.png);
+}
+.top{
+    display: flex;
+    justify-content: space-between;
+}
+.rankbar{
+width: 50vw;
+height: 15vh;
+background-color: rgb(41, 41, 42);
+border-radius: 14px;
+border: 8px solid rgb(70, 68, 68);
+display: flex;
+align-items: center;
+justify-content: space-around;
+
+}
+
+.rank{
+ width: 20vw;
+ height: 20vw;
+ background-color: blue;
+ background-position: center;
+ background-repeat: no-repeat;
+ background-size: cover;
+}
+
+.resources{
+    margin-top: 3vh;
+    width:50%;
+    height: 20vh;
+    display: flex;
+    align-items: top;
+    justify-content: space-around;
+
+}
+.W,.C{
+    display: flex;
+    justify-content: space-between;
+
+}
+.W1,.C1{
+    width: 9vw;
+    height: 9vw;
+    border-radius: 50%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 130%;
+}
+.W1{
+    background-image: url(picturesforlimbo/Wtoken.webp);
+}
+.C1{
+    background-image: url(picturesforlimbo/Crystal\ toxen.jpeg);
+}
+.player{
+    margin-left: 25%;
+    transform: translateY(-50%);
+    animation: idle 2s ease infinite;
+    width: 50vw;
+    height: 35vh;
+    background-color: blue;
+}
+.side{
+    width: 15%;
+    height: 24vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.shop,.skins,.pet{
+    width: 24vw;
+    height: 30%;
+    background-repeat: no-repeat;
+    background-size: 150%;
+    background-position: center;
+}
+.skins{
+    background-size: 130%;
+    background-image: url(picturesforlimbo/skins.png);
+}
+.shop{
+    background-image: url(picturesforlimbo/SHOP.png);
+}
+.pet{
+    border-radius: 20px;
+    background-size: 80%;
+    background-image: url(picturesforlimbo/dAWG.png);
+}
+.bottom{
+    margin-top: 3vh;
+    width: 100vw;
+    height: 15vh;
+    background-color: rgb(246, 237, 237);
+    display: flex;
+}
+.biome,.play{
+    width: 50%;
+    height: 15vh;
+    border: 3px solid black;
+}
+.play{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
+.yellow{
+    width: 100%;
+    height: 70%;
+    background-color: rgb(221, 211, 21);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-direction: column;
+    font-size: xx-large;
+}
+.orange{
+    width: 100%;
+    height: 30%;
+    background-color: orange;
+}
+.battlepage{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+    display: none;
+}
+.ground{
+    transform: translateY(60vh);
+    width:100%;
+    height: 40vh;
+    background-color: rgb(0, 255, 76);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    
+}
+.arrows{
+    margin-top: 10vh;
+    justify-content: space-between;
+    width:60vw;
+    display: flex;
+    height: 10vh;
+
+}
+#arrow1,#arrow2{
+    width:47%;
+    height:100%;
+    background-color: rgb(122, 122, 131);
+    border-radius: 14px;
+    border: 4px solid black;
+    font-size: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.playera{
+    transition: transform 0.2s ease;
+    position: fixed;
+    margin-top: 48vh;
+    margin-left: 8vw;
+    width: 16vw;
+    height: 12vh;
+    background-color: blue;
+    border-radius: 10px;
+   
+}
+@keyframes idle {
+    0%{
+        transform: translateY(-50%) rotate(3deg);
+    }
+    50%{
+        transform:  translateY(-50%) rotate(-3deg);
+    }
+    100%{
+        transform: translateY(-50%) rotate(3deg);
+    }
+}
